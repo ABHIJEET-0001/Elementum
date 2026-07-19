@@ -18,13 +18,13 @@ export default function Testimonials() {
   return (
     <section id="testimonials" className="testimonials section-pad">
       <div className="wrap testimonials__inner">
-        <div className="testimonials__avatars testimonials__avatars--left" aria-hidden="true">
+        <div className="testimonials__avatars testimonials__avatars--left reveal reveal-slide-left reveal-delay-2" aria-hidden="true">
           {LEFT.map((a) => (
             <Avatar key={a.initials} {...a} />
           ))}
         </div>
 
-        <div className="testimonials__body">
+        <div className="testimonials__body reveal reveal-slide-up">
           <h2 className="testimonials__heading">
             What our customers say <Underline>about us</Underline>
           </h2>
@@ -42,7 +42,7 @@ export default function Testimonials() {
           </blockquote>
         </div>
 
-        <div className="testimonials__avatars testimonials__avatars--right" aria-hidden="true">
+        <div className="testimonials__avatars testimonials__avatars--right reveal reveal-slide-right reveal-delay-2" aria-hidden="true">
           {RIGHT.map((a) => (
             <Avatar key={a.initials} {...a} />
           ))}
