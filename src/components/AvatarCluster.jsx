@@ -20,7 +20,12 @@ export default function AvatarCluster() {
           initials={member.initials}
           tone={member.tone}
           size={member.size}
-          style={{ marginTop: member.lift, marginLeft: i === 0 ? 0 : -18 }}
+          className="reveal reveal-scale-in"
+          style={{
+            marginTop: member.lift,
+            marginLeft: i === 0 ? 0 : -18,
+            transitionDelay: `${300 + i * 60}ms`
+          }}
         />
       ))}
     </div>
