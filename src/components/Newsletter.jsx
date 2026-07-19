@@ -13,7 +13,7 @@ export default function Newsletter() {
 
   return (
     <section id="contact" className="newsletter section-pad">
-      <div className="wrap newsletter__inner">
+      <div className="wrap newsletter__inner reveal reveal-slide-up">
         <div className="newsletter__blob" aria-hidden="true" />
 
         <h2 className="newsletter__heading">
