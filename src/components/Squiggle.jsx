@@ -1,7 +1,7 @@
 export default function Squiggle({ className = '', color = 'var(--coral)', flip = false }) {
   return (
     <svg
-      className={className}
+      className={`${className} reveal`}
       viewBox="0 0 400 60"
       fill="none"
       preserveAspectRatio="none"
