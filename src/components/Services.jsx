@@ -17,13 +17,17 @@ export default function Services() {
   return (
     <section id="services" className="services section-pad">
       <div className="wrap">
-        <h2 className="services__heading">
+        <h2 className="services__heading reveal reveal-slide-up">
           What we <span className="mark mark--mint">can</span> offer you!
         </h2>
 
         <ul className="services__list">
-          {SERVICES.map((service) => (
-            <li key={service.title} className="services__row">
+          {SERVICES.map((service, i) => (
+            <li
+              key={service.title}
+              className="services__row reveal reveal-slide-up"
+              style={{ transitionDelay: `${i * 100}ms` }}
+            >
               <span className="services__label">{service.label}</span>
               <span className="services__title">{service.title}</span>
               <span className="services__arrow" aria-hidden="true">
