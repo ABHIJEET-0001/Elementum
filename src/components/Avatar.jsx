@@ -7,10 +7,10 @@ const PALETTE = {
   sky: '#8CB6C9',
 }
 
-export default function Avatar({ initials, tone = 'clay', size = 64, style }) {
+export default function Avatar({ initials, tone = 'clay', size = 64, style, className = '' }) {
   return (
     <div
-      className="avatar"
+      className={`avatar ${className}`}
       style={{
         width: size,
         height: size,
