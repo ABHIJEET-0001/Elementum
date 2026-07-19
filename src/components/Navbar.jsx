@@ -21,7 +21,7 @@ export default function Navbar() {
         </nav>
 
         <button
-          className="navbar__toggle"
+          className={`navbar__toggle ${open ? 'is-open' : ''}`}
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -32,15 +32,13 @@ export default function Navbar() {
         </button>
       </div>
 
-      {open && (
-        <nav className="navbar__mobile" aria-label="Mobile">
-          {LINKS.map((label) => (
-            <a key={label} href={`#${label.toLowerCase()}`} onClick={() => setOpen(false)}>
-              {label}
-            </a>
-          ))}
-        </nav>
-      )}
+      <nav className={`navbar__mobile ${open ? 'is-open' : ''}`} aria-label="Mobile">
+        {LINKS.map((label) => (
+          <a key={label} href={`#${label.toLowerCase()}`} onClick={() => setOpen(false)}>
+            {label}
+          </a>
+        ))}
+      </nav>
     </header>
   )
 }
