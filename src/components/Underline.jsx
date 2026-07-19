@@ -1,6 +1,6 @@
 export default function Underline({ children, color = 'var(--yellow)' }) {
   return (
-    <span className="underline-stroke">
+    <span className="underline-stroke reveal">
       {children}
       <svg viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true">
         <path
